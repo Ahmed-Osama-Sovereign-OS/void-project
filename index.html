@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VOID_KERNEL_X | متجر الأسلحة الرقمية</title>
+    <style>
+        /* الألوان المستوحاة من شاشات الهاكرز */
+        :root {
+            --primary-green: #00ff41;
+            --dark-bg: #050505;
+            --blood-red: #ff0000;
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: var(--primary-green);
+            font-family: 'Courier New', Courier, monospace;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        /* رأس الصفحة */
+        header {
+            padding: 50px;
+            text-align: center;
+            border-bottom: 2px solid var(--primary-green);
+            background: linear-gradient(to bottom, #1a1a1a, #050505);
+        }
+
+        h1 {
+            font-size: 4rem;
+            margin: 0;
+            text-shadow: 0 0 20px var(--primary-green);
+            letter-spacing: 5px;
+        }
+
+        .subtitle {
+            color: var(--blood-red);
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-top: 10px;
+        }
+
+        /* قسم المميزات */
+        .container {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 20px;
+            border: 1px solid #333;
+            background: rgba(0, 255, 65, 0.05);
+        }
+
+        .feature-list {
+            list-style: none;
+            padding: 0;
+            font-size: 1.1rem;
+        }
+
+        .feature-list li {
+            margin-bottom: 15px;
+            padding-right: 30px;
+            position: relative;
+        }
+
+        .feature-list li::before {
+            content: ">>";
+            position: absolute;
+            right: 0;
+            color: var(--blood-red);
+        }
+
+        /* قسم الأسعار */
+        .price-box {
+            border: 2px dashed var(--blood-red);
+            padding: 30px;
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        .btc-address {
+            background: #222;
+            padding: 10px;
+            color: white;
+            font-size: 0.9rem;
+            word-break: break-all;
+        }
+
+        /* زر الشراء */
+        .buy-button {
+            background-color: var(--blood-red);
+            color: white;
+            padding: 20px 50px;
+            border: none;
+            font-size: 1.5rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        .buy-button:hover {
+            background-color: #990000;
+            box-shadow: 0 0 30px var(--blood-red);
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            font-size: 0.8rem;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>VOID_KERNEL_X</h1>
+        <div class="subtitle">النظام الذي لا يرحم | مخصص لنواة لينكس</div>
+    </header>
+
+    <div class="container">
+        <h2>المواصفات التقنية للسلاح:</h2>
+        <ul class="feature-list">
+            <li><b>تخفي النواة:</b> يختفي في الذاكرة باسم عمليات النظام الأساسية.</li>
+            <li><b>البقاء الأبدي:</b> لا يمكن حذفه حتى بصلاحيات الـ Root (ميزة chattr +i).</li>
+            <li><b>الزحف الشبكي:</b> يصيب الأجهزة المجاورة تلقائياً عبر ثغرات SSH و SMB.</li>
+            <li><b>تدمير البيانات:</b> تشفير XOR عميق يتبعه مسح فيزيائي مستحيل الاستعادة.</li>
+            <li><b>واجهة الرعب:</b> قفل كامل للشاشة مع شعار الجمجمة وعداد التدمير.</li>
+        </ul>
+
+        <div class="price-box">
+            <h2 style="color: var(--blood-red);">السعر: 1.5 BTC (حوالي $100,000)</h2>
+            <p>للحصول على الكود المصدري الكامل وحقوق البيع:</p>
+            <div class="btc-address">عنوان المحفظة: bc1qVOID_X_OSAMA_REAPER_2026_DONOT_SEND</div>
+            <a href="mailto:reaper@darkmail.com" class="buy-button">اطلب السلاح الآن</a>
+        </div>
+    </div>
+
+    <footer>
+        جميع الحقوق محفوظة © 2026 | تطوير: Ahmed Osama
+    </footer>
+
+</body>
+</html>
